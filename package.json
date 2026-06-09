@@ -1,24 +1,28 @@
 {
-  "name": "crud-usuarios-ts",
+  "name": "api-usuarios-1",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "API Usuarios 1",
+  "main": "src/server.js",
   "scripts": {
-    "dev": "nodemon src/index.ts",
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
     "build": "tsc",
-    "start": "node dist/index.js"
+    "start": "node dist/server.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "express",
+    "api",
+    "rest",
+    "node"
+  ],
+  "author": "Ariel",
   "license": "ISC",
   "dependencies": {
-    "express": "^5.2.1"
+    "express": "^4.22.2"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
     "@types/node": "^25.3.5",
-    "nodemon": "^3.1.14",
-    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
     "typescript": "^5.9.3"
   }
 }
